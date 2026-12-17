@@ -21,3 +21,7 @@ Homepage = "https://github.com/yeager/snap-l10n"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.snap-l10n.svg", "data/icons/snap-l10n.svg"]
+"share/applications" = ["data/se.danielnylander.snap-l10n.desktop"]
