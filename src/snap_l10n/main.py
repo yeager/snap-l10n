@@ -568,9 +568,9 @@ class SnapL10nApp(Adw.Application):
     def __init__(self):
         super().__init__(
             application_id=APPID,
-        GLib.set_application_name(_("Snap Translation Status"))
             flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
         )
+        GLib.set_application_name(_("Snap Translation Status"))
         if HAS_NOTIFY:
             _Notify.init(_NOTIFY_APP)
 

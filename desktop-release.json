@@ -1,0 +1,12 @@
+{
+  "name": "snap-l10n",
+  "version": "0.2.13",
+  "module": "snap_l10n",
+  "python_path": "src",
+  "entry": "snap_l10n.main:main",
+  "icon": "se.danielnylander.snap-l10n",
+  "description": "View snap package translation status",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
